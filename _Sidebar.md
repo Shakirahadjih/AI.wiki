@@ -5,9 +5,7 @@
 * [Design & Styling]()
 
 ## Design Rationale
-
 ## Product Biografie
-
 ## Individual reflections
 
 * [Mark]()
