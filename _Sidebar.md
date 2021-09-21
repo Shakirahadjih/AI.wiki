@@ -8,6 +8,6 @@
 ## Product Biografie
 ## Individual reflections
 
-* [Mark]()
-* [Esther]()
+* [Mark van Heusden]()
+* [Esther Willems]()
 * [Shakira Hadjih]()
