@@ -1,1 +1,1 @@
-AI - Posture Bot // Mark van Heusden // Esther Willems // Shakira Hadjih
+🤖 AI - Posture Bot // Mark van Heusden // Esther Willems // Shakira Hadjih
